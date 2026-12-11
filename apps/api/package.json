@@ -1,0 +1,25 @@
+{
+  "name": "@logistics/api",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch --env-file=.env src/server.ts",
+    "start": "tsx --env-file=.env src/server.ts",
+    "setup-db": "tsx --env-file=.env src/setup-db-cli.ts",
+    "seed-sample-pricing": "tsx --env-file=.env src/seed-sample-pricing-cli.ts",
+    "make-admin": "tsx --env-file=.env src/make-admin-cli.ts",
+    "opay:check": "tsx --env-file=.env src/opay-check-cli.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@logistics/domain": "workspace:*",
+    "express": "^5.3.0",
+    "mongodb": "^7.9.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "mongodb-memory-server": "^11.4.0"
+  }
+}
